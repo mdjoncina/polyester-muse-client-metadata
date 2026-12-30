@@ -1,5 +1,5 @@
 {
-  "client_id": "https://mdjoncina.github.io/polyester-muse-client-metadata/polyester-muse-client-metadata.json",
+  "client_id": "https://cdn.jsdelivr.net/gh/mdjoncina/polyester-muse-client-metadata@main/polyester-muse-client-metadata.json",
   "client_name": "Meta Muse Polyester Testnet",
   "client_uri": "https://github.com/mdjoncina/polyester-muse-client-metadata",
   "redirect_uris": ["https://agent.meta.ai/api/hatch/oauth/callback"],
